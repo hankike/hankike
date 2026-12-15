@@ -1,6 +1,6 @@
 **Hello! I'm Hank Eichstaedt 👋**
 
-I am a data analyst with a background in mathematics and statistics, with a primary focus on sports analytics and data driven decision making. I mainly enjoy data visualization, 
+I am a data analyst with a background in mathematics and statistics, with a primary focus on sports analytics and data driven decision making. I mainly enjoy data visualization, although recently I have focused on programming, databasing, and experimenting with different statistical methods to uncover new insights from data. While the majority of my previous work is centered around sports analytics, I am also interested in quantitative political science and am open to branching out into new areas of data analytics. Beyond data analytics, I have a strong passion for mathematics and gardening ➗🪴.
 
 
 **Education**
@@ -29,6 +29,8 @@ Developed a predictive model using historic Premier League match data to estimat
 **Contact**
 - Email: hank.eichstaedt@gmail.com
 - LinkedIn: https://www.linkedin.com/in/hank-eichstaedt/
+
+Pronouns: He/Him
 
 <!---
 hankike/hankike is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
