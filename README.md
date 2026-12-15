@@ -1,11 +1,34 @@
-Hello! My name is Hank Eichstaedt and I am a data analyst. 
+**Hello! I'm Hank Eichstaedt 👋**
 
-In the past I have primarily worked with sports data, but I am looking to branch out into new areas.
+I am a data analyst with a background in mathematics and statistics, with a primary focus on sports analytics and data driven decision making. I mainly enjoy data visualization, 
 
-I graduated from Louisiana State University in 2024 with a mathematics major and statistics minor. I am currently enrolled at IU Indianapolis and pursuing my Masters in Data Analytics.
 
--  Pronouns: he/him
--  How to reach me: hank.eichstaedt@gmail.com or hank_ike on Twitter/X
+**Education**
+- Indiana University Indianapolis - M.S. in Data Analytics *(Currently Enrolled)*
+- Louisiana State University - B.S. in Mathematics, Minor in Statistics *(2020 - 2024)*
+
+**Projects**
+
+**NFL Big Data Bowl 2027 - "Use the Force, Scouts"**
+
+Submission for the 2027 NFL Big Data Bowl. Analyzed NFL in-game player tracking to find the relationship between a players size and movement in a force generated statistic. Compared results to NFL Combine tracking data during drills to find a correlation between force generated during drills and force generated during games. Applied statistical analysis, Principal Component Analysis (PCA), and Pearson/Spearman correlation models to identify these correlations.
+- [Kaggle Writeup](https://kaggle.com/competitions/nfl-big-data-bowl-2027/writeups/use-the-force-scouts)
+- [Kaggle Notebook](https://www.kaggle.com/code/hankike/use-the-force-markdown)
+- [GitHub Repository](https://github.com/hankike/Big_Data_Bowl_27)
+
+**Premier League Match Predictions**
+
+Developed a predictive model using historic Premier League match data to estimate total scoring and their associated outcomes. Applied a Poisson regression model utilizng rolling statistical features to evaluate team performance and predict future match performances.
+- [GitHub Repository](https://github.com/hankike/Premier_Prediction)
+
+**Technical Skills**
+- Programing: Python, R
+- Databases: phpMyAdmin, MySQL
+- Other Skills: Microsoft Excel, Google Sheets, Microsoft PowerPoint
+
+**Contact**
+- Email: hank.eichstaedt@gmail.com
+- LinkedIn: https://www.linkedin.com/in/hank-eichstaedt/
 
 <!---
 hankike/hankike is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
