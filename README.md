@@ -11,7 +11,7 @@ I am a data analyst with a background in mathematics and statistics, with a prim
 
 **NFL Big Data Bowl 2027 - "Use the Force, Scouts"**
 
-Submission for the 2027 NFL Big Data Bowl. Analyzed NFL in-game player tracking to find the relationship between a players size and movement in a force generated statistic. Compared results to NFL Combine tracking data during drills to find a correlation between force generated during drills and force generated during games. Applied statistical analysis, Principal Component Analysis (PCA), and Pearson/Spearman correlation models to identify these correlations.
+Submission for the 2027 NFL Big Data Bowl. Analyzed NFL in-game player tracking data to find the relationship between a players size and movement in a force generated statistic. Compared results to NFL Combine tracking data during drills to find a correlation between force generated during drills and force generated during games. Applied statistical analysis, Principal Component Analysis (PCA), and Pearson/Spearman correlation models to identify these correlations.
 - [Kaggle Writeup](https://kaggle.com/competitions/nfl-big-data-bowl-2027/writeups/use-the-force-scouts)
 - [Kaggle Notebook](https://www.kaggle.com/code/hankike/use-the-force-markdown)
 - [GitHub Repository](https://github.com/hankike/Big_Data_Bowl_27)
