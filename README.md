@@ -16,6 +16,12 @@ Submission for the 2027 NFL Big Data Bowl. Analyzed NFL in-game player tracking 
 - [Kaggle Notebook](https://www.kaggle.com/code/hankike/use-the-force-markdown)
 - [GitHub Repository](https://github.com/hankike/Big_Data_Bowl_27)
 
+**Dietitian Calculator**
+
+Created a calculator using Python code and Streamlit that can aid dietitians in common calculations to save time during their work days. Current functions within the app include: *Ideal Body Weight* using gender, height, and current weight. 
+- [Streamlit Link](https://hankike-dietitian-calculator.streamlit.app/)
+- [GitHub Repository](https://github.com/hankike/Dietitian_Calculator)
+
 **Premier League Match Predictions**
 
 Developed a predictive model using historic Premier League match data to estimate total scoring and their associated outcomes. Applied a Poisson regression model utilizng rolling statistical features to evaluate team performance and predict future match performances.
